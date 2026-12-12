@@ -2,7 +2,7 @@ export const HomeData = {
   banner: {
     trustLabel: "Advanced Cornea & Keratoconus Care",
     title: "Trusted Keratoconus Treatment at Pixel Eye Hospital, Hyderabad",
-    subheadline: "Blurred vision, changing glasses power, or irregular cornea? Get expert keratoconus diagnosis and advanced treatment to protect your vision early.",
+    subheadline: "Blurred vision, changing glasses power or irregular cornea? Get expert keratoconus diagnosis and treatment. Book your appointment today.",
     primaryCTA: "Book a Keratoconus Consultation",
     secondaryCTA: "Call Now / WhatsApp Now",
     highlights: [
